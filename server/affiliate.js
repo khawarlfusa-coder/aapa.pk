@@ -36,7 +36,9 @@ const RULES = [
   [/ajwain|saunf/, ['Airtight spice containers', 'Electric spice grinder', 'Food diary notebook']],
   [/khushk-jild/, ['Cool mist humidifier', 'Compact umbrella', 'Soft cotton gloves']],
   [/aankhon|screen/, ['Adjustable laptop stand', 'Desk lamp with adjustable brightness', 'Analog kitchen timer']],
-  [/acne|muhasay/, ['Soft cotton face towel set', 'Silk pillowcase', 'Non-comedogenic SPF 30 sunscreen']]
+  [/acne|muhasay/, ['Soft cotton face towel set', 'Silk pillowcase', 'Non-comedogenic SPF 30 sunscreen']],
+  [/charbi|belly/, ['Body tape measure', 'Body weight bathroom scale', 'Step counter pedometer']],
+  [/dalchini|cinnamon/, ['Digital kitchen scale with grams', 'Airtight spice containers', 'Food diary notebook']]
 ];
 const DEFAULT = ['Digital kitchen scale', 'Insulated water bottle 1 liter'];
 
