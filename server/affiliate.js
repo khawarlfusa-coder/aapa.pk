@@ -39,7 +39,9 @@ const RULES = [
   [/acne|muhasay/, ['Soft cotton face towel set', 'Silk pillowcase', 'Non-comedogenic SPF 30 sunscreen']],
   [/charbi|belly/, ['Body tape measure', 'Body weight bathroom scale', 'Step counter pedometer']],
   [/dalchini|cinnamon/, ['Digital kitchen scale with grams', 'Airtight spice containers', 'Food diary notebook']],
-  [/dengue|machar/, ['Mosquito net for bed', 'Window mosquito mesh screen', 'Digital forehead thermometer']]
+  [/dengue|machar/, ['Mosquito net for bed', 'Window mosquito mesh screen', 'Digital forehead thermometer']],
+  [/calcium|haddi/, ['Digital kitchen scale', 'Insulated food jar for yogurt', 'Food diary notebook']],
+  [/kaale-halkay|dark-circles/, ['Reusable cooling gel eye mask', 'Silk pillowcase', 'Wedge pillow for sleeping elevated']]
 ];
 const DEFAULT = ['Digital kitchen scale', 'Insulated water bottle 1 liter'];
 
