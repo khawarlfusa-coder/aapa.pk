@@ -11,6 +11,7 @@ Goal: AdSense approval -> traffic from the 667K Facebook page -> revenue (ads fi
 
 ## Cadence
 2 new articles/day (rotate categories). Backlog topics: diabetes warning signs (IDF: Pakistan 26.7% in 2021 atlas, ~27% undiagnosed), PCOS basics, constipation/fibre, hair fall causes, kidney stones & water, cholesterol & desi khana, heat stroke prevention, Ramadan-style fasting basics, back pain & posture, iron-rich desi recipes, sehri/iftar for diabetics, child nutrition (NNS stunting), sunscreen & pigmentation, dandruff, migraine triggers.
+Published through 2026-11-12 (batch1-23): all of the above except heat stroke prevention, Ramadan fasting basics, sehri/iftar for diabetics (keep for Feb 2027). Fresh backlog: UTI in women, knee pain & joints (older women), oily skin & blackheads, chapped lips & cold sores, sugar-free desi sweets, children screen time & sleep, hepatitis B/C in Pakistan, gout & uric acid, breakfast myths (paratha vs oats).
 
 ## Facebook loop (traffic)
 Post each article as link + 1-line hook + image in the morning (9-11am PKT) and evening (8-10pm). Use the clean `/article/<slug>` URL. Reuse best performers as Reels (30-60s text-over-video).

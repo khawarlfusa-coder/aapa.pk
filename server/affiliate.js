@@ -4,6 +4,8 @@ const TAG = process.env.AMAZON_TAG || '9252888-20';
 const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 
 const RULES = [
+  [/thyroid/, ['Digital forehead thermometer', 'Food diary notebook', 'Weekly pill organizer']],
+  [/vitamin-b12/, ['Insulated food jar for yogurt', 'Meal prep containers', 'Food diary notebook']],
   [/fatty-liver/, ['Digital kitchen scale', 'Step counter pedometer', 'Portion control plates']],
   [/lehsan/, ['Garlic press', 'Airtight spice containers', 'Electric spice grinder']],
   [/smog/, ['Portable HEPA air purifier', 'Indoor air quality monitor', 'Window draft sealing strips']],
@@ -41,7 +43,9 @@ const RULES = [
   [/dalchini|cinnamon/, ['Digital kitchen scale with grams', 'Airtight spice containers', 'Food diary notebook']],
   [/dengue|machar/, ['Mosquito net for bed', 'Window mosquito mesh screen', 'Digital forehead thermometer']],
   [/calcium|haddi/, ['Digital kitchen scale', 'Insulated food jar for yogurt', 'Food diary notebook']],
-  [/kaale-halkay|dark-circles/, ['Reusable cooling gel eye mask', 'Silk pillowcase', 'Wedge pillow for sleeping elevated']]
+  [/kaale-halkay|dark-circles/, ['Reusable cooling gel eye mask', 'Silk pillowcase', 'Wedge pillow for sleeping elevated']],
+  [/chalna|qadam|walking/, ['Step counter pedometer', 'Walking shoes with cushioning', 'Insulated water bottle 1 liter']],
+  [/jhuriyan|wrinkle/, ['SPF 50 sunscreen', 'UV protection sunglasses', 'Wide brim sun hat']]
 ];
 const DEFAULT = ['Digital kitchen scale', 'Insulated water bottle 1 liter'];
 
