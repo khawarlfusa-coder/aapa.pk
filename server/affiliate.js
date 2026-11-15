@@ -5,6 +5,8 @@ const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG
 
 const RULES = [
   [/pishab|uti/, ['Insulated water bottle 1 liter', 'Reusable drinking straws', 'Toilet step stool']],
+  [/hepatitis/, ['Disposable gloves first aid kit', 'Personal grooming kit with travel case', 'Digital forehead thermometer']],
+  [/paratha|oats|naashte/, ['Digital kitchen scale', 'Airtight oats storage container', 'Non-stick tawa']],
   [/screen-time/, ['Children picture story books', 'Kids sand timer', 'Analog alarm clock without phone']],
   [/thyroid/, ['Digital forehead thermometer', 'Food diary notebook', 'Weekly pill organizer']],
   [/vitamin-b12/, ['Insulated food jar for yogurt', 'Meal prep containers', 'Food diary notebook']],
