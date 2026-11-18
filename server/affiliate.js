@@ -30,6 +30,8 @@ const RULES = [
   [/shehad-limoo|limoo/, ['Manual citrus juicer', 'Insulated water bottle 1 liter', 'Reusable drinking straws']],
   [/dandruff|roosi/, ['Wide tooth comb', 'Silk pillowcase', 'Extra cotton towel set']],
   [/sunscreen|dhabbe/, ['SPF 50 sunscreen', 'Wide brim sun hat', 'Compact umbrella']],
+  [/typhoid/, ['Digital forehead thermometer', 'Insulated water bottle 1 liter', 'Hand sanitizer pump bottle']],
+  [/bachon-ko-sabzi|picky/, ['Kids bento lunch box', 'Vegetable cutter shapes set', 'Kids apron and utensil set']],
   [/gout|uric/, ['Insulated water bottle 1 liter', 'Digital kitchen scale', 'Food diary notebook']],
   [/ghutnon|osteoarthritis/, ['Electric heating pad', 'Hot water bottle with cover', 'Step counter pedometer']],
   [/kamar-dard/, ['Electric heating pad', 'Hot water bottle with cover', 'Step counter pedometer']],
