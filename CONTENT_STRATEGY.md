@@ -27,7 +27,7 @@ Monday: check Search Console (indexed pages, queries). Rewrite 5 old thin posts 
 
 ## Niche focus (owner request, Oct 2026)
 Mix daily: gharelu totkay/remedies (only with honest evidence level: "limited evidence" when so), weight loss, women's health (periods, PCOS, iron, pregnancy nutrition basics, menopause), everyday health, Healthline-style explainers.
-Published 2026-11-24 (batch34): phati ehriyan, lambi khansi. Published 2026-11-25 (batch35): ispaghol evidence check, sugar ke mareez ke pair ki dekhbhal. Fresh ideas next: sardiyon mein thande haath pair, nazar ki kamzori bachon mein, kaan ka dard bachon mein, khurrata (snoring) kab fikar, dant ki sensitivity.
+Published 2026-11-24 (batch34): phati ehriyan, lambi khansi. Published 2026-11-25 (batch35): ispaghol evidence check, sugar ke mareez ke pair ki dekhbhal. Published 2026-11-27 (batch36): bachon mein kaan ka dard, khurrate (snoring). Fresh ideas next: sardiyon mein thande haath pair, nazar ki kamzori bachon mein, dant ki sensitivity, munh ke chhaale, bachon mein qabz.
 Backlog adds (Nov 2026, most earlier items now published): thyroid (hypothyroid) alamaat khawateen mein, UTI/peshab ki jalan khawateen mein, methi dana evidence check, kalonji evidence check, typhoid/XDR Pakistan, hothon ka phatna sardiyon mein, nakhun ki sehat, protein kitna chahiye (daal/chanay), bachon ko sabzi khilane ke tareeqay, gale ki kharash aur namak ke gharare. Older adds: PCOS basics, period cramps (what helps, what doesn't), pregnancy nutrition basics, menopause symptoms, ajwain/saunf/adrak remedies (what evidence exists), honey-lemon water myth check, apple cider vinegar claims, hair fall causes, constipation & fibre.
 
 ## Amazon affiliate
