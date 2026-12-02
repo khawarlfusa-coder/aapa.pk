@@ -34,3 +34,5 @@ Backlog adds (Nov 2026, most earlier items now published): thyroid (hypothyroid)
 Tag 9252888-20 (Associates account of the owner, tax info still pending as of 2026-10-20). Links are added automatically at the end of each article by server/affiliate.js (RULES by slug keyword; add a rule when a new topic needs different products). Only tools/gadgets, never supplements or "cure" products. Disclosure text must stay in the box and on About.
 
 Published 2026-12-01 (batch39): sar ki juein (head lice), sardiyon mein thande haath pair (Raynaud/chilblains). Fresh ideas next: nazar ki kamzori bachon mein, masoorhon se khoon aana, bachon mein pait ke keere, naak se khoon aana (nakseer), sardiyon mein joron ka akarna.
+
+Published 2026-12-02 (batch40): nakseer (naak se khoon aana), bachon mein pait ke keere. Fresh ideas next: nazar ki kamzori bachon mein, masoorhon se khoon aana, sardiyon mein joron ka akarna, bachon mein nazla zukam, khushk jild sardiyon mein.
