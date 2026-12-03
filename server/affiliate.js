@@ -4,6 +4,8 @@ const TAG = process.env.AMAZON_TAG || '9252888-20';
 const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 
 const RULES = [
+  [/masoorh|gum-disease/, ['Extra soft bristle toothbrush', 'Interdental brushes pack', '2 minute sand timer for brushing']],
+  [/nazar-ki-kamzori/, ['Kids outdoor play ball set', 'Desk lamp with adjustable brightness', 'Hard shell kids eyeglass case']],
   [/nakseer|nosebleed/, ['Cool mist humidifier', 'Reusable gel ice pack', 'Kids nail clipper set']],
   [/pait-ke-keere|worms/, ['Liquid hand soap pump bottle', 'Nail brush for scrubbing', 'Kids nail clipper set']],
   [/juein|head-lice/, ['Fine tooth metal lice comb', 'Hair clips for sectioning', 'Wide tooth comb']],

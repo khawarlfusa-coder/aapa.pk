@@ -36,3 +36,5 @@ Tag 9252888-20 (Associates account of the owner, tax info still pending as of 20
 Published 2026-12-01 (batch39): sar ki juein (head lice), sardiyon mein thande haath pair (Raynaud/chilblains). Fresh ideas next: nazar ki kamzori bachon mein, masoorhon se khoon aana, bachon mein pait ke keere, naak se khoon aana (nakseer), sardiyon mein joron ka akarna.
 
 Published 2026-12-02 (batch40): nakseer (naak se khoon aana), bachon mein pait ke keere. Fresh ideas next: nazar ki kamzori bachon mein, masoorhon se khoon aana, sardiyon mein joron ka akarna, bachon mein nazla zukam, khushk jild sardiyon mein.
+
+Published 2026-12-03 (batch41): masoorhon se khoon aana, bachon mein nazar ki kamzori. Fresh ideas next: sardiyon mein joron ka akarna, bachon mein nazla zukam, munh ki badbu, hichki (hiccups) kya karein, pair ki nas charhna (muscle cramps).
