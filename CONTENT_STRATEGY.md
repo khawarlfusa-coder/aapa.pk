@@ -38,3 +38,5 @@ Published 2026-12-01 (batch39): sar ki juein (head lice), sardiyon mein thande h
 Published 2026-12-02 (batch40): nakseer (naak se khoon aana), bachon mein pait ke keere. Fresh ideas next: nazar ki kamzori bachon mein, masoorhon se khoon aana, sardiyon mein joron ka akarna, bachon mein nazla zukam, khushk jild sardiyon mein.
 
 Published 2026-12-03 (batch41): masoorhon se khoon aana, bachon mein nazar ki kamzori. Fresh ideas next: sardiyon mein joron ka akarna, bachon mein nazla zukam, munh ki badbu, hichki (hiccups) kya karein, pair ki nas charhna (muscle cramps).
+
+Published 2026-12-04 (batch42): hichki (hiccups), pair ki nas charhna (leg cramps). Fresh ideas next: sardiyon mein joron ka akarna, munh ki badbu, khushk jild sardiyon mein, aankh phadakna, seene ki jalan raat ko, bachon ka bistar geela karna.
