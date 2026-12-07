@@ -47,3 +47,6 @@ Published 2026-12-07 (batch44): kaan ka mail (ear wax), aankh phadakna (eyelid t
 
 Published 2026-12-07 (batch45, 2nd run of the day): aankh ki guhanjni (stye), ungliyan chatkhana (knuckle cracking) ka sach. Fresh ideas next: sardiyon mein joron ka akarna, seene ki jalan raat ko, bachon mein nazla zukam, kaan mein awaz aana (tinnitus), aankhon ka khushk hona (dry eyes), nakhun chabana (nail biting) ki aadat. Fetch note: pubmed.ncbi.nlm.nih.gov pages need cookies; use eutils efetch (db=pubmed&id=PMID&rettype=abstract&retmode=text) to read abstracts.
 Push fixed 2026-12-07: GitHub login saved in Git Credential Manager; batch19-45 pushed and verified live (HTTP 200) on aapa.pk. Each run: compare git ls-remote origin main with local HEAD before claiming anything is live.
+
+## SEO / indexing (2026-12-07)
+Search Console: 50 indexed, 383 'Discovered - currently not indexed'. Fixed in server/ssr.js: homepage topic index, /category/<slug> hubs, related-articles block, BreadcrumbList. Posts under 500 words are noindex,follow and excluded from the sitemap (362 old 2016 imports). Keep every new article 600+ words. Weekly: rewrite a few old thin posts past 500 words (they become indexable automatically), best candidates first: topics with Facebook demand.
