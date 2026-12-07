@@ -4,6 +4,11 @@ const TAG = process.env.AMAZON_TAG || '9252888-20';
 const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 
 const RULES = [
+  [/kaan-main-pani/, ['Silicone swim earplugs', 'Swim cap', 'Soft cotton towels']],
+  [/sunburn/, ['SPF 50 sunscreen', 'Wide brim sun hat', 'Compact umbrella']],
+  [/dehydration/, ['Insulated water bottle 1 liter', 'Kids insulated water bottle', 'Measuring jug 1 liter']],
+  [/ringworm/, ['Cotton bath towel set', 'Laundry basket with lid', 'Liquid hand soap pump bottle']],
+  [/pasina/, ['Moisture wicking socks', 'Cotton socks pack', 'Underarm sweat pads']],
   [/guhanjni|stye/, ['Soft cotton washcloths', 'Extra cotton towel set', 'Liquid hand soap pump bottle']],
   [/chatkhana|knuckle/, ['Hand grip stress ball', 'Adjustable laptop stand', 'Analog kitchen timer']],
   [/kaan-ka-mail|ear-wax/, ['Soft cotton washcloths', 'Small glass dropper bottle', 'Analog kitchen timer']],

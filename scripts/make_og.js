@@ -42,7 +42,7 @@ const all = process.argv.includes('--all');
 let n = 0;
 for (const p of posts) {
   const f = path.join(OUT, p.slug + '.png');
-  if (fs.existsSync(f) || (!all && !String(p.createdAt).startsWith('2026'))) continue;
+  if (fs.existsSync(f) || (!all && !String(p.updatedAt || p.createdAt).startsWith("2026"))) continue;
   fs.writeFileSync(f, new Resvg(svg(p), { fitTo: { mode: 'width', value: 1200 } }).render().asPng());
   n++;
 }
