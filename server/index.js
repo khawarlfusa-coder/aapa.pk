@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const path = require('path');
 const apiRoutes = require('./routes/api');
-const { renderArticle, sitemap } = require('./ssr');
+const { renderArticle, renderHome, renderCategory, sitemap } = require('./ssr');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -16,6 +16,18 @@ app.use(express.urlencoded({ extended: true }));
 
 // SEO: server-rendered articles, old ?slug= URLs 301 to clean ones (must precede static)
 app.get('/article.html', (req, res) => req.query.slug ? res.redirect(301, '/article/' + encodeURIComponent(req.query.slug)) : res.redirect(301, '/'));
+// SEO: homepage and category hubs are server-rendered so crawlers get real links; old ?category= URLs 301 to the hubs
+const CAT_OLD = { 'Health & Disease Prevention': 'health', 'Gharelu Totkay & Remedies': 'gharelu-totkay', 'Beauty & Skin Care': 'beauty-skin-care', 'Weight Loss & Diet': 'weight-loss', 'Nutrition & Desi Recipes': 'nutrition' };
+app.get(['/', '/index.html'], (req, res, next) => {
+  if (req.query.search) return next();
+  if (CAT_OLD[req.query.category]) return res.redirect(301, '/category/' + CAT_OLD[req.query.category]);
+  if (req.path === '/index.html') return res.redirect(301, '/');
+  res.send(renderHome());
+});
+app.get('/category/:slug', (req, res, next) => {
+  const html = renderCategory(req.params.slug);
+  html ? res.send(html) : next();
+});
 app.get('/sitemap.xml', (req, res) => res.type('application/xml').send(sitemap()));
 
 // Serve static assets from public

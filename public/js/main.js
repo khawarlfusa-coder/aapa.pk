@@ -386,7 +386,7 @@ const App = {
 
       // Fill Article Header
       document.getElementById('articleCategory').textContent = post.category;
-      document.getElementById('articleCategory').href = `/index.html?category=${encodeURIComponent(post.category)}`;
+      if (!ssr) document.getElementById('articleCategory').href = `/index.html?category=${encodeURIComponent(post.category)}`;
       document.getElementById('articleHeadline').textContent = post.title;
       document.getElementById('articleReviewerName').textContent = 'Aapa.PK Editorial Team';
       const authorEl = document.getElementById('articleAuthorName');
@@ -419,7 +419,7 @@ const App = {
         }
       }
 
-      document.getElementById('articleBody').innerHTML = contentHtml;
+      if (!ssr) document.getElementById('articleBody').innerHTML = contentHtml;
 
       // Render Table of Contents
       const tocList = document.getElementById('tocList');
