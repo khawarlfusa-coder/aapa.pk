@@ -42,3 +42,5 @@ Published 2026-12-03 (batch41): masoorhon se khoon aana, bachon mein nazar ki ka
 Published 2026-12-04 (batch42): hichki (hiccups), pair ki nas charhna (leg cramps). Fresh ideas next: sardiyon mein joron ka akarna, munh ki badbu, khushk jild sardiyon mein, aankh phadakna, seene ki jalan raat ko, bachon ka bistar geela karna.
 
 Published 2026-12-05 (batch43): munh ki badbu, bachon ka bistar geela karna. Fresh ideas next: sardiyon mein joron ka akarna, khushk jild sardiyon mein, aankh phadakna, seene ki jalan raat ko, bachon mein nazla zukam, kaan ka mail (ear wax).
+
+Published 2026-12-07 (batch44): kaan ka mail (ear wax), aankh phadakna (eyelid twitching). Fresh ideas next: sardiyon mein joron ka akarna, seene ki jalan raat ko, bachon mein nazla zukam, aankh mein guhanjni (stye), kaan mein awaz aana (tinnitus), ungliyan chatkhana (knuckle cracking) ka sach. Fetch note: mayoclinic.org and aao.org return 403 to automated fetch; nhs.uk, nei.nih.gov, my.clevelandclinic.org work (curl with browser UA).
