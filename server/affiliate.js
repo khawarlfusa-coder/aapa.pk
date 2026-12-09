@@ -4,6 +4,8 @@ const TAG = process.env.AMAZON_TAG || '9252888-20';
 const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 
 const RULES = [
+  [/tinnitus/, ['White noise machine', 'Noise reduction earplugs', 'Pillow speaker for sleep']],
+  [/dry-eyes/, ['Cool mist humidifier', 'Wraparound sunglasses', 'Soft cotton washcloths']],
   [/kaan-main-pani/, ['Silicone swim earplugs', 'Swim cap', 'Soft cotton towels']],
   [/sunburn/, ['SPF 50 sunscreen', 'Wide brim sun hat', 'Compact umbrella']],
   [/dehydration/, ['Insulated water bottle 1 liter', 'Kids insulated water bottle', 'Measuring jug 1 liter']],
