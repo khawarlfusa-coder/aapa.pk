@@ -36,6 +36,23 @@ function related(post) {
     `<a href="/category/${slug}">${esc(CATS[slug][1])}: tamam mazameen &rarr;</a></nav>`;
 }
 
+// Traffic: readers arrive from the Facebook page; share buttons push articles into WhatsApp groups, the follow box brings them back.
+const FB_PAGE = 'https://www.facebook.com/lifestylefitnessbykhawar';
+const btn = (href, bg, label) => `<a href="${href}" target="_blank" rel="noopener" style="display:inline-block;margin:0 8px 8px 0;padding:9px 16px;border-radius:8px;background:${bg};color:#fff;font-weight:600;text-decoration:none">${label}</a>`;
+function share(post, heading) {
+  const url = `${SITE}/article/${encodeURIComponent(post.slug)}`;
+  return `<div class="share-bar" style="margin:18px 0">${heading ? `<p style="margin:0 0 8px;font-weight:600">${heading}</p>` : ''}` +
+    btn('https://wa.me/?text=' + encodeURIComponent(post.title + ' ' + url), '#25d366', 'WhatsApp par bhejein') +
+    btn('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '#1877f2', 'Facebook par share karein') + '</div>';
+}
+const follow = () => `<div class="follow-box" style="margin:28px 0;padding:16px 18px;border-radius:10px;background:#eff6ff;border:1px solid #bfdbfe">` +
+  `<p style="margin:0 0 10px"><strong>Roz naye sehat ke mazameen</strong> seedhe apni Facebook feed mein parhein.</p>${btn(FB_PAGE, '#1877f2', 'Aapa.PK page follow karein')}</div>`;
+// Two same-category links before the 4th section: readers who stop halfway still see a next article.
+function inline(post) {
+  const items = good(post.category).filter(p => p.slug !== post.slug).slice(6, 8);
+  return items.length ? `<p class="inline-related" style="margin:18px 0;padding:12px 16px;border-left:4px solid #007a78;background:#f0fdfa"><strong>Yeh bhi parhein:</strong> ${items.map(link).join(' &middot; ')}</p>` : '';
+}
+
 function renderHome() {
   const blocks = Object.keys(CATS).map(slug => {
     const items = good(CATS[slug][0]);
@@ -84,7 +101,7 @@ function renderArticle(slug) {
   // ponytail: fake "medically reviewed by <doctor>" banner removed - those names were not real reviewers.
   const byline = `<div class="article-trust-banner"><div class="trust-item"><span>By <strong>Aapa.PK Editorial Team</strong></span></div>` +
     `<div class="trust-item" style="margin-left:auto"><span style="font-size:.8rem;color:#64748b">${esc(post.readTime)}</span></div></div>`;
-  const body = String(post.content).replace(/<div class="article-ad-slot"[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g, '');
+  const body = String(post.content).replace(/<div class="article-ad-slot"[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g, '').replace('<h2 id="s4"', inline(post) + '<h2 id="s4"');
 
   return tpl()
     .replace(/(<meta name="robots" content=")[^"]*/, (m, a) => isThin(post) ? a + 'noindex, follow' : m)
@@ -101,7 +118,7 @@ function renderArticle(slug) {
     .replace(/<!-- Healthline Medical Review Trust Banner -->[\s\S]*?(?=\s*<\/div>\s*<!-- Article Hero)/, byline)
     .replace(/(id="articleCoverImage")( alt="[^"]*")?/, `$1 alt="${esc(post.title)}"`)
     .replace(/(<img src=")("\s+id="articleCoverImage")/, `$1${esc(post.coverImage)}$2`)
-    .replace(/(id="articleBody">)[\s\S]*?(<\/main>)/, `$1${body}${box(post.slug)}${related(post)}$2`)
+    .replace(/(id="articleBody">)[\s\S]*?(<\/main>)/, `$1${share(post)}${body}${share(post, 'Yeh maloomat kisi ke kaam aa sakti hai? Aage bhejein:')}${follow()}${box(post.slug)}${related(post)}$2`)
     .replace(/(id="tocList">)[\s\S]*?(<\/ul>)/, `$1${toc}$2`);
 }
 
