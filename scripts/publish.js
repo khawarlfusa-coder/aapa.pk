@@ -25,7 +25,8 @@ function build(a, date) {
     id: 'post_' + a.slug.slice(0, 40), title: a.title, slug: a.slug, category: a.category, summary: a.summary,
     author: { name: 'Aapa.PK Editorial Team', role: 'Editorial Team' },
     readTime: Math.max(3, Math.round(words / 180)) + ' min read', evidenceLevel: a.evidence || 'General health guidance',
-    coverImage: `https://images.unsplash.com/${COVERS[a.category]}?auto=format&fit=crop&w=1000&q=80`,
+    // own photo if scripts/get_cover.js saved one, else the category stock photo
+    coverImage: fs.existsSync(path.join(__dirname, '..', 'public', 'covers', a.slug + '.jpg')) ? `/covers/${a.slug}.jpg` : `https://images.unsplash.com/${COVERS[a.category]}?auto=format&fit=crop&w=1000&q=80`,
     featured: false, tags: a.tags, tableOfContents: toc, content, createdAt: date, updatedAt: date,
     metaDescription: a.summary
   };

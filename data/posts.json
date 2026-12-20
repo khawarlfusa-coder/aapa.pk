@@ -11,7 +11,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "American Academy of Pediatrics, American Dental Association, American Academy of Pediatric Dentistry",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-ka-angootha-choosna-kab-fikar-karein-daant-aur-aadat-chhurane-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Angootha Choosna",
@@ -67,7 +67,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK), Harvard Nutrition Source, PubMed reviews aur studies",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/gajar-ke-faiday-sardiyon-mein-aankhein-vitamin-a-kacchi-ya-paki-aur-halwa.jpg",
     "featured": false,
     "tags": [
       "Gajar",
@@ -131,7 +131,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "USDA FoodData Central, Harvard Nutrition Source, NHS, PubMed",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/shakarkandi-ke-faiday-sardiyon-mein-vitamin-a-fiber-sugar-ke-mareez-ubli-ya-bhuni.jpg",
     "featured": false,
     "tags": [
       "Shakarkandi",
@@ -191,7 +191,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK), AAOS OrthoInfo, NIAMS (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kalai-ka-dard-carpal-tunnel-raat-ko-haath-sun-hona-wajohat-aaram-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kalai Ka Dard",
@@ -251,7 +251,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK), NIAMS (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-eczema-khushk-kharish-wali-jild-wajohat-moisturiser-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Eczema",
@@ -315,7 +315,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), AAOS OrthoInfo",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kohni-ka-dard-tennis-elbow-wajohat-aaram-ke-tareeqay-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kohni Ka Dard",
@@ -379,7 +379,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NEJM (NIH study), Journal of Obesity review, NHS",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardiyon-mein-wazan-kyun-barhta-hai-winter-weight-gain-sach-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Sardiyon Mein Wazan",
@@ -439,7 +439,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK), NIDDK (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/seene-ki-jalan-raat-ko-heartburn-acid-reflux-wajohat-sone-ka-tareeqa-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Seene Ki Jalan",
@@ -499,7 +499,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), CDC, World Health Organization (WHO)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-chicken-pox-laakra-kakra-alamaat-kharish-mein-araam-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Chicken Pox",
@@ -563,7 +563,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), NIAMS (NIH), CDC, Cleveland Clinic, Mass General Brigham",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardiyon-mein-joron-ka-akarna-joint-stiffness-wajohat-garam-sikai-warzish-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Joron Ka Dard",
@@ -627,7 +627,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "World Health Organization (WHO), NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-khasra-measles-alamaat-teeka-ghar-par-dekhbhal-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Khasra",
@@ -687,7 +687,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), American Academy of Orthopaedic Surgeons (AAOS)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ehri-ka-dard-plantar-fasciitis-subah-pehla-qadam-wajohat-warzish-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Ehri Ka Dard",
@@ -751,7 +751,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), US FDA, American Academy of Pediatrics",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-nazla-zukam-ghar-par-dekhbhal-khansi-ke-sharbat-ka-sach-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Bachon Ka Zukam",
@@ -811,7 +811,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), American Academy of Orthopaedic Surgeons, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/gardan-ka-dard-neck-pain-takiya-mobile-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Gardan Ka Dard",
@@ -871,7 +871,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), American Academy of Dermatology, DermNet",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/paon-ki-ungliyon-ke-beech-khujli-athletes-foot-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Paon Ki Khujli",
@@ -931,7 +931,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), American Academy of Orthopaedic Surgeons",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kandhe-ka-jam-jana-frozen-shoulder-alamaat-warzish-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kandhe Ka Dard",
@@ -995,7 +995,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Royal College of Podiatry, DermNet",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/paon-ki-badbu-smelly-feet-wajohat-gharelu-tareeqay-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Paon Ki Badbu",
@@ -1059,7 +1059,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, NIDCR (US National Institutes of Health), American Dental Association",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/munh-ka-khushk-hona-dry-mouth-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Munh Ka Khushk Hona",
@@ -1123,7 +1123,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, NIDDK and NINDS (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ungliyon-ka-sun-hona-jhunjhunahat-pins-and-needles-wajohat-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Jhunjhunahat",
@@ -1183,7 +1183,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, American Academy of Pediatrics, FDA, American Dental Association",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-daant-nikalna-teething-alamaat-kya-karein-aur-kin-cheezon-se-bachein.jpg",
     "featured": false,
     "tags": [
       "Daant Nikalna",
@@ -1247,7 +1247,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, NIDCD (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/chakkar-aana-vertigo-sar-ghoomna-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Chakkar Aana",
@@ -1307,7 +1307,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NIDCD (NIH), NHS",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/awaz-ka-baith-jana-hoarseness-wajohat-gharelu-tareeqay-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Awaz Baith Jana",
@@ -1367,7 +1367,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "National Eye Institute (NIH), NHS",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/aankhon-ka-khushk-hona-dry-eyes-wajohat-gharelu-tareeqay-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Dry Eyes",
@@ -1431,7 +1431,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NIDCD (NIH), NHS, WHO",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kaan-mein-seeti-ya-awaz-aana-tinnitus-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Tinnitus",
@@ -1495,7 +1495,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "Harvard Health, Cleveland Clinic, PubMed studies",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ungliyan-chatkhana-knuckle-cracking-kya-is-se-gathiya-hota-hai-tehqeeq-ka-sach.jpg",
     "featured": false,
     "tags": [
       "Ungliyan Chatkhana",
@@ -1559,7 +1559,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/aankh-ki-guhanjni-stye-garam-sikai-ka-tareeqa-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Guhanjni",
@@ -1623,7 +1623,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, NIH National Eye Institute, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/aankh-phadakna-eyelid-twitching-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Aankh Phadakna",
@@ -1683,7 +1683,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kaan-ka-mail-ear-wax-safai-ka-sahi-tareeqa-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kaan Ka Mail",
@@ -1747,7 +1747,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, American Academy of Pediatrics, NIH NIDDK",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-ka-bistar-geela-karna-bedwetting-wajohat-kya-karein-aur-kab-doctor.jpg",
     "featured": false,
     "tags": [
       "Bistar Geela Karna",
@@ -1807,7 +1807,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, American Dental Association",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/munh-ki-badbu-bad-breath-wajohat-zaban-ki-safai-aur-kab-dentist.jpg",
     "featured": false,
     "tags": [
       "Munh Ki Badbu",
@@ -1871,7 +1871,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Mayo Clinic, AAOS",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/pair-ki-nas-charhna-wajohat-fori-kya-karein-aur-bachao.jpg",
     "featured": false,
     "tags": [
       "Nas Charhna",
@@ -1931,7 +1931,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Mayo Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hichki-kyun-aati-hai-rokne-ke-tareeqay-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Hichki",
@@ -1991,7 +1991,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NIH (National Eye Institute), NHS, WHO",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-nazar-ki-kamzori-alamaat-ainak-aur-aankhon-ka-test.jpg",
     "featured": false,
     "tags": [
       "Nazar Ki Kamzori",
@@ -2055,7 +2055,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, NIH (NIDCR), CDC",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/masoorhon-se-khoon-aana-wajohat-brush-ka-sahi-tareeqa-aur-kab-dentist.jpg",
     "featured": false,
     "tags": [
       "Masoorhon Se Khoon",
@@ -2119,7 +2119,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "WHO, CDC, NHS",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-pait-ke-keere-alamaat-aur-bachao.jpg",
     "featured": false,
     "tags": [
       "Pait Ke Keere",
@@ -2183,7 +2183,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/nakseer-naak-se-khoon-aana-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Nakseer",
@@ -2243,7 +2243,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), NIAMS (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardiyon-mein-thande-haath-pair-raynaud-chilblains-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Thande Haath Pair",
@@ -2303,7 +2303,7 @@
     },
     "readTime": "7 min read",
     "evidenceLevel": "CDC, NHS (UK), American Academy of Pediatrics",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sar-ki-juein-head-lice-kaise-khatam-karein-kanghi-dawa-aur-totkon-ka-sach.jpg",
     "featured": false,
     "tags": [
       "Sar Ki Juein",
@@ -2367,7 +2367,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "American Dental Association, Cleveland Clinic, NHS (UK), NIDCR (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/danton-ki-sensitivity-thanda-garam-lagna-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Danton Ki Sensitivity",
@@ -2431,7 +2431,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), American Academy of Pediatrics",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-bukhar-fever-kab-fikar-karein-aur-ghar-par-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Bachon Mein Bukhar",
@@ -2491,7 +2491,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NIDDK (US National Institutes of Health), NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-qabz-constipation-alamaat-khuraak-aur-toilet-ki-aadat.jpg",
     "featured": false,
     "tags": [
       "Bachon Mein Qabz",
@@ -2555,7 +2555,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), NIDCR (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/munh-ke-chhaale-mouth-ulcers-wajohat-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Munh Ke Chhaale",
@@ -2619,7 +2619,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NHS (UK), NHLBI (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/khurrate-snoring-kyun-aate-hain-kya-karein-aur-kab-fikar-karein.jpg",
     "featured": false,
     "tags": [
       "Khurrate",
@@ -2683,7 +2683,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "CDC, NIDCD (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-kaan-ka-dard-ear-infection-alamaat-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kaan Ka Dard",
@@ -2747,7 +2747,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "CDC: Your Feet and Diabetes (2024); NIDDK: Diabetes & Foot Problems",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sugar-ke-mareez-ke-pair-ki-dekhbhal-diabetic-foot-roz-ki-aadatein.jpg",
     "featured": false,
     "tags": [
       "Diabetes",
@@ -2812,7 +2812,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "Jovanovski et al., Am J Clin Nutr 2018 (28 RCTs); Anderson et al., Am J Clin Nutr 2000; Gibb et al., Am J Clin Nutr 2015; NIDDK constipation diet guidance; Cleveland Clinic psyllium drug info",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ispaghol-psyllium-ke-faiday-qabz-cholesterol-aur-sugar-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Ispaghol",
@@ -2873,7 +2873,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "CDC Chest Cold Basics (2025), NHS Cough (2023), WHO Tuberculosis fact sheet, CDC Pertussis symptoms",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/lambi-khansi-cough-kitne-din-normal-hai-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Khansi",
@@ -2934,7 +2934,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "American Academy of Dermatology: How to care for dry, cracked heels (2022)",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/phati-ehriyan-cracked-heels-sardiyon-mein-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Phati Ehriyan",
@@ -2994,7 +2994,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC Steps for Losing Weight, NIDDK (NIH) Dieting & Gallstones, HHS MyHealthfinder",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hafte-mein-kitna-wazan-kam-karna-mehfooz-hai-tez-diet-ka-sach.jpg",
     "featured": false,
     "tags": [
       "Wazan Kam Karna",
@@ -3050,7 +3050,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "WHO diarrhoeal disease fact sheet (March 2024)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-dast-diarrhea-ors-zinc-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Dast",
@@ -3114,7 +3114,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "US FDA qualified health claim (2003), Harvard Nutrition Source, NHS",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardiyon-mein-dry-fruits-badam-akhrot-moongphali-kitne-khayein.jpg",
     "featured": false,
     "tags": [
       "Dry Fruits",
@@ -3174,7 +3174,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "WHO fact sheet, UNICEF aur CDC ki public guidance",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-namoniya-pneumonia-alamaat-khatre-ki-nishaniyan-aur-bachao.jpg",
     "featured": false,
     "tags": [
       "Pneumonia",
@@ -3234,7 +3234,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "WHO guidelines (2015 sugars, 2023 non-sugar sweeteners), FDA aur university extension guidance",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sugar-free-mithai-aur-meethay-wazan-ke-liye-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Sugar Free",
@@ -3294,7 +3294,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "American Academy of Dermatology aur Mayo Clinic ki public guidance",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kamzor-aur-tootne-wale-nakhun-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Nakhun",
@@ -3354,7 +3354,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "American Academy of Dermatology (oily skin aur acne self-care guidance)",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/chehre-ki-chiknai-oily-skin-aur-blackheads-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Oily Skin",
@@ -3414,7 +3414,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "PubMed par shaya randomized trials ke meta-analyses aur case reports (limited evidence)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kalonji-ke-faiday-sugar-bp-aur-cholesterol-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Kalonji",
@@ -3474,7 +3474,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "CDC (Sore Throat Basics) aur Mayo Clinic (Sore throat: symptoms, causes, treatment)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/gale-ki-kharash-namak-ke-gharare-aur-kya-madad-karta-hai.jpg",
     "featured": false,
     "tags": [
       "Gale Ki Kharash",
@@ -3534,7 +3534,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "American Academy of Dermatology (chapped lips aur cold sores self-care guidance)",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hothon-ka-phatna-sardiyon-mein-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Hothon Ka Phatna",
@@ -3598,7 +3598,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "American Academy of Pediatrics (HealthyChildren.org): 10 Tips for Parents of Picky Eaters",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-ko-sabzi-khilane-ke-tareeqay-picky-eating-aur-sabr.jpg",
     "featured": false,
     "tags": [
       "Bachon Ki Ghiza",
@@ -3666,7 +3666,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "CDC (Typhoid Fever: About, Signs and Symptoms, Prevention, Treatment) aur WHO Typhoid Fact Sheet",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/typhoid-bukhar-kya-hai-alamaat-bachao-aur-vaccine-pakistan.jpg",
     "featured": false,
     "tags": [
       "Typhoid",
@@ -3726,7 +3726,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIH NIAMS (Osteoarthritis: Symptoms, Causes, Risk Factors; Diagnosis, Treatment and Steps to Take)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ghutnon-ka-dard-osteoarthritis-khawateen-mein-kya-madad-karta-hai.jpg",
     "featured": false,
     "tags": [
       "Ghutnon Ka Dard",
@@ -3782,7 +3782,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIH NIAMS (Gout: Symptoms, Causes, Risk Factors; Diagnosis, Treatment and Steps to Take)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/gout-uric-acid-kya-hai-alamaat-wajohat-aur-khuraak.jpg",
     "featured": false,
     "tags": [
       "Gout",
@@ -3842,7 +3842,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "Harvard T.H. Chan Nutrition Source: Protein (citing National Academy of Medicine)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/protein-kitna-chahiye-daal-chanay-anda-aur-desi-khanay-se-hisaab.jpg",
     "featured": false,
     "tags": [
       "Protein",
@@ -3898,7 +3898,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NIH NCCIH (Fenugreek: Usefulness and Safety); limited evidence",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/methi-dana-fenugreek-ke-faiday-sugar-aur-doodh-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Methi Dana",
@@ -3954,7 +3954,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "Harvard T.H. Chan Nutrition Source (Oats)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/naashte-mein-paratha-ya-oats-kya-behtar-hai-sach-aur-ghalatfehmiyan.jpg",
     "featured": false,
     "tags": [
       "Naashta",
@@ -4014,7 +4014,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "WHO fact sheets (hepatitis B, hepatitis C)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hepatitis-b-aur-c-kya-hain-wajohat-bachao-aur-test-kab-karwayein.jpg",
     "featured": false,
     "tags": [
       "Hepatitis B",
@@ -4074,7 +4074,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "WHO guidelines 2019",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-mein-screen-time-aur-neend-who-guidelines-aur-ghar-ke-asaan-usool.jpg",
     "featured": false,
     "tags": [
       "Screen Time",
@@ -4130,7 +4130,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NIDDK, Mayo Clinic, Harvard Health",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/pishab-mein-jalan-uti-khawateen-wajohat-bachao-aur-kab-doctor.jpg",
     "featured": false,
     "tags": [
       "UTI",
@@ -4186,7 +4186,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS (UK National Health Service)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/vitamin-b12-vegetarian-khawateen-kami-wajohat-aur-khuraak.jpg",
     "featured": false,
     "tags": [
       "Vitamin B12",
@@ -4251,7 +4251,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIDDK (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/thyroid-ki-alamaat-khawateen-mein-kab-test-karwayein.jpg",
     "featured": false,
     "tags": [
       "Thyroid",
@@ -4312,7 +4312,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "American Academy of Dermatology, Cleveland Clinic, Mayo Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/chehre-ki-jhuriyan-waqt-se-pehle-kyun-aati-hain-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Jhuriyan",
@@ -4377,7 +4377,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "CDC, WHO, JAMA Internal Medicine 2019, Lancet Public Health 2022",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/roz-kitna-chalna-chahiye-10-hazar-qadam-ka-sach.jpg",
     "featured": false,
     "tags": [
       "Walking",
@@ -4442,7 +4442,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "Mayo Clinic, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/aankhon-ke-neeche-kaale-halkay-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Dark Circles",
@@ -4502,7 +4502,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "Bone Health & Osteoporosis Foundation, Mayo Clinic, J Health Popul Nutr 2011 (Pakistan study)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/calcium-aur-haddiyon-ki-mazbooti-doodh-ke-ilawa-desi-khanay.jpg",
     "featured": false,
     "tags": [
       "Calcium",
@@ -4567,7 +4567,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NEJM 2022 trial, JAMA Internal Medicine 2020 trial, NIA, Mayo Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/intermittent-fasting-se-wazan-kam-hota-hai-sach-kya-hai.jpg",
     "featured": false,
     "tags": [
       "Intermittent Fasting",
@@ -4627,7 +4627,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "WHO, CDC",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/dengue-ki-alamaat-khatre-ki-nishaniyan-aur-bachne-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Dengue",
@@ -4691,7 +4691,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "NIH NCCIH, German BfR (coumarin risk assessment). Evidence level: limited/unclear",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/dalchini-ke-faiday-sugar-mein-kitna-sach-aur-kitni-miqdar-theek.jpg",
     "featured": false,
     "tags": [
       "Dalchini",
@@ -4755,7 +4755,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "CDC, Mayo Clinic, American Heart Association, IDF",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/pait-ki-charbi-kam-karne-ke-tareeqay-sach-aur-ghalatfehmiyan.jpg",
     "featured": false,
     "tags": [
       "Belly Fat",
@@ -4819,7 +4819,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "American Academy of Dermatology, NIH NIAMS",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/keel-muhasay-acne-ki-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Acne",
@@ -4884,7 +4884,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "MedlinePlus (NIH), National Nutrition Survey Pakistan 2018",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/iron-wale-desi-khanay-khoon-ki-kami-mein-kya-khayen.jpg",
     "featured": false,
     "tags": [
       "Iron",
@@ -4945,7 +4945,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NCCIH (NIH), limited evidence",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/lehsan-ke-faiday-cholesterol-bp-aur-zukam-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Lehsan",
@@ -5009,7 +5009,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIDDK (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/fatty-liver-kya-hai-alamaat-wajohat-aur-bachao.jpg",
     "featured": false,
     "tags": [
       "Fatty Liver",
@@ -5073,7 +5073,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "American Academy of Ophthalmology, American Optometric Association",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/screen-se-aankhon-ki-thakan-aur-jalan-se-bachne-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Aankhein",
@@ -5137,7 +5137,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "FDA, ACOG",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/din-mein-kitni-chai-coffee-theek-hai-caffeine-ka-hisaab.jpg",
     "featured": false,
     "tags": [
       "Chai",
@@ -5201,7 +5201,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "WHO, CDC",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/smog-se-bachne-ke-tareeqay-mask-ghar-aur-bachon-ki-hifazat.jpg",
     "featured": false,
     "tags": [
       "Smog",
@@ -5261,7 +5261,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "American Heart Association, Harvard Health",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/roz-anda-khana-theek-hai-cholesterol-aur-dil-ka-sach.jpg",
     "featured": false,
     "tags": [
       "Anda",
@@ -5321,7 +5321,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "American Academy of Dermatology",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardiyon-mein-khushk-jild-se-bachne-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Khushk Jild",
@@ -5377,7 +5377,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "Review articles (PMC), limited human evidence",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ajwain-saunf-hazme-ke-liye-kitna-sach-kya-kaam-karta-hai.jpg",
     "featured": false,
     "tags": [
       "Ajwain",
@@ -5434,7 +5434,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "WHO, NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/chai-mein-cheeni-kitni-theek-hai-free-sugar-ka-hisaab.jpg",
     "featured": false,
     "tags": [
       "Chai",
@@ -5494,7 +5494,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS (UK), CDC",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/dil-ka-daura-heart-attack-ki-alamaat-aur-foran-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Heart Attack",
@@ -5554,7 +5554,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NCCIH (NIH), NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sardi-zukam-ke-gharelu-totkay-kya-kaam-karta-hai-kya-nahi.jpg",
     "featured": false,
     "tags": [
       "Zukam",
@@ -5618,7 +5618,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK), CDC",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/zukam-aur-flu-mein-farq-pehchan-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Flu",
@@ -5682,7 +5682,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIH NCCIH (limited evidence)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/haldi-ke-faiday-doodh-aur-khane-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Haldi",
@@ -5742,7 +5742,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/menopause-ki-alamaat-aur-sehatmand-guzarne-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Menopause",
@@ -5802,7 +5802,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC, NHS (UK)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hamal-mein-sahi-khuraak-folic-acid-aur-ghar-ka-khana.jpg",
     "featured": false,
     "tags": [
       "Hamal",
@@ -5862,7 +5862,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "Limited to moderate evidence (NIH NCCIH, systematic review)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/adrak-ke-faiday-matli-aur-dard-mein-kitna-sach.jpg",
     "featured": false,
     "tags": [
       "Adrak",
@@ -5922,7 +5922,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "UNICEF Pakistan (NNS 2018), WHO",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/bachon-ki-ghiza-pakistan-mein-stunting-aur-sahi-khuraak.jpg",
     "featured": false,
     "tags": [
       "Bachon Ki Ghiza",
@@ -5982,7 +5982,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS (UK), Mayo Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/migraine-ke-triggers-pehchanein-aur-bachein.jpg",
     "featured": false,
     "tags": [
       "Migraine",
@@ -6038,7 +6038,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS, CDC",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kamar-dard-mein-kya-karein-aur-kab-doctor-se-milein.jpg",
     "featured": false,
     "tags": [
       "Kamar Dard",
@@ -6098,7 +6098,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC, American Academy of Dermatology (AAD)",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sunscreen-aur-chehre-ke-dhabbe-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Sunscreen",
@@ -6158,7 +6158,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/dandruff-roosi-ki-wajohat-aur-kya-karein.jpg",
     "featured": false,
     "tags": [
       "Dandruff",
@@ -6218,7 +6218,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NIDDK (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/pathri-kidney-stone-se-bachne-ke-tareeqay-pani-aur-khuraak.jpg",
     "featured": false,
     "tags": [
       "Kidney Stone",
@@ -6278,7 +6278,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC, NHS, WHO",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/cholesterol-aur-desi-khana-kya-khayen-kya-kam-karein.jpg",
     "featured": false,
     "tags": [
       "Cholesterol",
@@ -6338,7 +6338,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS, WHO (limited evidence for special claims)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/shehad-limoo-ka-pani-sach-kya-hai.jpg",
     "featured": false,
     "tags": [
       "Honey Lemon Water",
@@ -6402,7 +6402,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIDDK (NIH), Mayo Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/qabz-se-bachne-ke-tareeqay-fibre-aur-khuraak.jpg",
     "featured": false,
     "tags": [
       "Qabz",
@@ -6462,7 +6462,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS, DermNet NZ",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/baal-jharne-ki-wajohat-kab-fikar-karein.jpg",
     "featured": false,
     "tags": [
       "Hair Fall",
@@ -6522,7 +6522,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC, WHO, IDF Diabetes Atlas",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/diabetes-ki-alamaat-pakistan-mein-pehchaan-aur-bachao.jpg",
     "featured": false,
     "tags": [
       "Diabetes",
@@ -6582,7 +6582,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS, Merck Manual, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/periods-ke-dard-cramps-mein-kya-madad-karta-hai.jpg",
     "featured": false,
     "tags": [
       "Periods",
@@ -6642,7 +6642,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "Harvard Health Publishing (limited evidence)",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/apple-cider-vinegar-se-wazan-kam-hota-hai-sach-kya-hai.jpg",
     "featured": false,
     "tags": [
       "Apple Cider Vinegar",
@@ -6698,7 +6698,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "WHO, NICHD (NIH)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/pcos-kya-hai-alamaat-wajohat-aur-ilaaj.jpg",
     "featured": false,
     "tags": [
       "PCOS",
@@ -6758,7 +6758,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "WHO, American Heart Association",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/namak-aur-blood-pressure-kitna-namak-theek-hai.jpg",
     "featured": false,
     "tags": [
       "Namak",
@@ -6818,7 +6818,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "UNICEF Pakistan NNS 2018, NIH",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/khoon-ki-kami-anemia-alamaat-aur-khuraak.jpg",
     "featured": false,
     "tags": [
       "Khoon Ki Kami",
@@ -6878,7 +6878,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "CDC",
-    "coverImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ghar-ke-khane-se-wazan-kam-karne-ka-asaan-plan.jpg",
     "featured": false,
     "tags": [
       "Wazan Kam Karna",
@@ -6942,7 +6942,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NIDDK (US National Institutes of Health)",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/acidity-aur-gas-se-bachne-ke-tareeqay.jpg",
     "featured": false,
     "tags": [
       "Acidity",
@@ -7006,7 +7006,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "National Academies of Sciences (IOM 2004)",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/din-mein-kitna-pani-peena-chahiye.jpg",
     "featured": false,
     "tags": [
       "Pani",
@@ -7066,7 +7066,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "CDC, American College of Physicians",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/neend-na-aane-ke-asaan-gharelu-hal.jpg",
     "featured": false,
     "tags": [
       "Neend",
@@ -7134,7 +7134,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NIH, National Nutrition Survey Pakistan 2018",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/vitamin-d-ki-kami-alamaat-aur-hal.jpg",
     "featured": false,
     "tags": [
       "Vitamin D",
@@ -7459,7 +7459,7 @@
     },
     "readTime": "7 min read",
     "evidenceLevel": "High Evidence (28 Clinical Citations)",
-    "coverImage": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/proven-health-benefits-of-ashwagandha.jpg",
     "featured": true,
     "tags": [
       "Nutrition & Desi Recipes",
@@ -7518,7 +7518,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "High Evidence (19 Clinical Citations)",
-    "coverImage": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/magnesium-glycinate-vs-citrate.jpg",
     "featured": true,
     "tags": [
       "Nutrition & Desi Recipes",
@@ -7569,7 +7569,7 @@
     },
     "readTime": "6 min read",
     "evidenceLevel": "Evidence-Based (34 Sources)",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/ultimate-guide-intermittent-fasting-16-8.jpg",
     "featured": false,
     "tags": [
       "Gharelu Totkay & Remedies",
@@ -7616,7 +7616,7 @@
     },
     "readTime": "8 min read",
     "evidenceLevel": "High Evidence (42 Clinical Citations)",
-    "coverImage": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/gut-brain-connection-microbiome-mood.jpg",
     "featured": false,
     "tags": [
       "Gharelu Totkay & Remedies",
@@ -7663,7 +7663,7 @@
     },
     "readTime": "5 min read",
     "evidenceLevel": "Evidence-Based (22 Sources)",
-    "coverImage": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/omega-3-fatty-acids-epa-vs-dha.jpg",
     "featured": false,
     "tags": [
       "Weight Loss & Diet",
@@ -13340,7 +13340,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, American Academy of Dermatology",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/hath-pairon-main-pasina-aane-se-payen-chutkara-is-zabardst-tip-se.jpg",
     "featured": false,
     "tags": [
       "Zyada Pasina",
@@ -13404,7 +13404,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, American Academy of Dermatology",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/home-remedies-for-ringworm-in-urdu.jpg",
     "featured": false,
     "tags": [
       "Daad",
@@ -13464,7 +13464,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, American Academy of Dermatology",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/home-remedies-for-toenail-fungus.jpg",
     "featured": false,
     "tags": [
       "Nakhun Ka Fungus",
@@ -13853,7 +13853,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NHS, Cleveland Clinic",
-    "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/janiye-dehydration-se-kese-bach-sakte-hain.jpg",
     "featured": false,
     "tags": [
       "Dehydration",
@@ -14058,7 +14058,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "Cleveland Clinic, NHS",
-    "coverImage": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kaan-main-pani-jae-tou-aap-ko-ye-karna-chahiye.jpg",
     "featured": false,
     "tags": [
       "Kaan Mein Pani",
@@ -14165,7 +14165,7 @@
     },
     "readTime": "4 min read",
     "evidenceLevel": "NCCIH (NIH), FDA",
-    "coverImage": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/kiya-aap-jante-hain-energy-drink-pine-se-aap-ko-kia-hosakta-hai.jpg",
     "featured": false,
     "tags": [
       "Energy Drink",
@@ -16152,7 +16152,7 @@
     },
     "readTime": "3 min read",
     "evidenceLevel": "NHS, American Academy of Dermatology",
-    "coverImage": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=80",
+    "coverImage": "/covers/sunburn-treatment-in-urdu.jpg",
     "featured": false,
     "tags": [
       "Sunburn",
