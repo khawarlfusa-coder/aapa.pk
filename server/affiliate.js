@@ -4,6 +4,8 @@ const TAG = process.env.AMAZON_TAG || '9252888-20';
 const link = q => `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 
 const RULES = [
+  [/zyada-paseena|hyperhidrosis/, ['Moisture wicking socks', 'Cotton socks pack', 'Cotton hand towel set']],
+  [/til-ke-faiday/, ['Digital kitchen scale', 'Measuring cups and spoons set', 'Airtight kitchen storage containers']],
   [/gajar-ke-faiday/, ['Vegetable peeler and grater set', 'Vegetable steamer basket', 'Vegetable cleaning brush']],
   [/angootha-choosna/, ['Reward star chart for kids', 'Coloring books and crayons for kids', 'Building blocks for toddlers']],
 [/carpal-tunnel/, ['Wrist splint for night', 'Ergonomic keyboard wrist rest', 'Easy-grip kitchen tools']],
